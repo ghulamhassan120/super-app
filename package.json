@@ -1,0 +1,1 @@
+{"dependencies":{"archiver":"^7.0.1","express":"^4.19.2"},"description":"Super App - Bulk Video Downloader (YouTube / TikTok / Facebook)","main":"server.js","name":"super-app","scripts":{"start":"node server.js"},"version":"1.0.0"}
