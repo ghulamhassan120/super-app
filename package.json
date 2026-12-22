@@ -1,1 +1,1 @@
-{"dependencies":{"archiver":"^7.0.1","express":"^4.19.2"},"description":"Super App - Bulk Video Downloader (YouTube / TikTok / Facebook)","main":"server.js","name":"super-app","scripts":{"start":"node server.js"},"version":"1.0.0"}
+{"dependencies":{"archiver":"^7.0.1","next":"^15.1.0","react":"^19.0.0","react-dom":"^19.0.0"},"description":"Super App — Bulk Video Downloader (Next.js)","name":"super-app","private":true,"scripts":{"build":"next build","dev":"next dev","start":"next start"},"version":"2.0.0"}

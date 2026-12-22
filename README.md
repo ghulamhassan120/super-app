@@ -1,11 +1,13 @@
-# ⚡ Super App — Bulk Video Downloader
+# ⚡ Super App — Bulk Video Downloader (Next.js)
 
-Pehla feature: **Bulk Video Download**. YouTube / TikTok / Facebook ke 50 links tak dalo, ek click mein saari download, phir sab ek ZIP mein bhi mil jayengi.
+Super app ka pehla feature: **Bulk Video Download**. YouTube / TikTok / Facebook ke 50 links tak dalo, ek click mein saari download, phir sab ek ZIP mein bhi mil jayengi.
+
+Stack: **Next.js (App Router) + React**, API routes backend mein, download engine yt-dlp.
 
 ## Chalana kese hai (apne PC par)
 
-1. Node.js install ho (tumhare paas hai)
-2. Python ke saath yt-dlp install karo:
+1. Node.js install ho
+2. yt-dlp install karo:
    ```
    pip install yt-dlp
    ```
@@ -13,18 +15,18 @@ Pehla feature: **Bulk Video Download**. YouTube / TikTok / Facebook ke 50 links 
 3. Is folder mein:
    ```
    npm install
-   npm start
+   npm run dev
    ```
-4. Browser mein kholo: http://localhost:4000
+4. Browser mein kholo: http://localhost:3000
 
-## Features
+## Structure
 
-- 50 links tak ek saath (har link nayi line par)
-- Ek waqt mein 3 videos download (server par bojh nahi parta), baqi line mein
-- Har video ki live progress bar
-- Best quality MP4 (video + audio merge)
-- Har video alag download, ya **sab ek ZIP** mein
-- Fail honay wali video par wajah likhi ati hai, baqi chalti rehti hain
+- `app/page.js` — UI (links box, progress bars, ZIP button)
+- `app/api/download/route.js` — links le kar jobs shuru karta hai
+- `app/api/jobs/route.js` — progress check
+- `app/api/file/[name]/route.js` — ek video download
+- `app/api/zip/route.js` — saari ready videos ek ZIP mein
+- `lib/downloader.js` — yt-dlp queue (ek waqt mein 3 download)
 
 ## Note
 
